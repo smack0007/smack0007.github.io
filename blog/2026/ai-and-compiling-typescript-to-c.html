@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0"><meta name="description" content=""><meta name="author" content="Zachary Snow"><title>AI and compiling TypeScript to C</title><base href="https://smack0007.github.io"></base><link rel="stylesheet" type="text/css" href="css/style.css"><link rel="alternate" type="application/rss+xml" title="The Blog of Zachary Snow" href="feed.rss"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/site.webmanifest"></head><body><div class="wrap"><nav class="navbar navbar-expand-lg navbar-dark bg-dark"><h1><a class="navbar-brand" href="/">The Blog of Zachary Snow</a></h1><button id="navbar-toggler" class="navbar-toggler" type="button" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarSupportedContent"><ul class="navbar-nav mr-auto"><li class="nav-item"><a class="nav-link active" href="index.html">Home<span class="visually-hidden">(current)</span></a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="tags/index.html">Tags</a></li></ul><div class="social my-2 my-lg-0"><a href="https://twitter.com/smack0007" class="twitter" title="Twitter"><span class="icon-twitter"></span></a><a href="https://github.com/smack0007" class="github" title="Github"><span class="icon-github"></span></a><a href="https://paypal.me/smack0007" class="coffee" title="Buy me a Coffee"><span class="icon-mug"></span></a><a href="feed.rss" class="rss" title="RSS"><span class="icon-rss"></span></a></div></div></nav><main class="container"><div class="posts"><div class="post"><div class="post-header"><h2><a href="blog/2026/ai-and-compiling-typescript-to-c.html">AI and compiling TypeScript to C</a></h2><div class="meta"><span class="date"><span class="icon-calendar"></span>November 29, 2026</span><span class="tags"><a href="tags/ai/index.html"><span class="icon icon-price-tags"></span><span class="tagName">ai</span></a><a href="tags/copilot/index.html"><span class="icon icon-price-tags"></span><span class="tagName">copilot</span></a></span></div></div><div class="content"><p>I&#39;m being forced to change my employer and so I have a bit of downtime as
+the details are worked out. My next job is going to require the use of more
+AI than I currently use and so over the last couple of weeks I&#39;ve been really
+trying to build something with AI. I&#39;m taking on a project that I&#39;ve attempted
+multiple times in different forms which is attempting to compile one language
+into another.</p>
+<p>With the recent release of <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/">TypeScript 7.1 Beta</a>
+it is now possible to use the go TypeScript Compiler API from within node.js. I wanted
+to play with these bits and though I was quite skeptical at first, the <a href="https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/">MAI Code 2</a>
+model has shown itself to be quite capable of helping me build this project.</p>
+<!--more--><p>I built the inital repo structure and the absolute minimum version of the project that
+could only compile functions and the simplest statements. At first I only asked the model
+to help me with infrastructure tasks as I did not think the model would understand how to
+use the new TypeScript Compiler API. Eventually I gave in though and was presently surprised
+how well (and how quickly) the model could get new features implemented.</p>
+<p>I carefully reviewed every line the model produced at first. To start with the changes were
+small enough that this was managable. I would have the model refactor things as I saw fit.
+Eventually I sat up a concept of E2E tests which are just programs that get compiled to C
+and can then are run and compared to their expected output. The model has picked up on this
+(it&#39;s in the agents.md) and it uses these test to verify all new changes.</p>
+<p>An almost scary moment was the first time the model decided to create it&#39;s own e2e test without
+me instructing it named the test almost exactly how I would have named it.</p>
+<p>I tend to talk to the AI as if it were my intern and one time after asking it was is blocking
+us from getting feature X implemented it responded:</p>
+<pre><code>
+</code></pre><p>Which is just nuts to me. I realize the domain language of the project is a domain langauge that
+would be present in a lot of training data, it still put a smirk on my face though.</p>
+<p>Not everything is great about working with the AI though. The file that is responsible for the
+emit process has grown well beyond my capability to review and understand everything that happens
+inside of it. I realize that there is no way this file will ever be small even if I start splitting
+it into multiple files as there is just too much logic related to emitting the C code. I&#39;ve tried
+multiple refactoring sessions with the model and after a few more features have been implemented it
+feels like I need to do it again.</p>
+<p>I&#39;ve accepted this though as it has allowed me concentrate on other things like what does a custom
+runtime for the project look like and how does interop between the C world and the TypeScript world
+work. I would never have gotten this far as a single developer if I wasn&#39;t using AI.</p>
+<p>At this point I&#39;ve basically got a working compiler with most of the TypeScript/JavaScript features
+implemented. I&#39;ve decided not yet to open source the project until I&#39;ve built (mostly by hand) a
+significant set of smaller projects with the compiler.</p>
+</div></div></div><div class="clear"></div></main><footer class="p-13 p-md-5 mt-5 text-center text-muted bg-light"><div class="container"><ul class="links"><li><a href="https://twitter.com/smack0007" class="twitter" title="Twitter">Twitter</a></li><li><a href="https://github.com/smack0007" class="github" title="Github">GitHub</a></li><li><a href="https://paypal.me/smack0007" class="coffee" title="Buy me a Coffee">Buy me a Coffee</a></li><li><a href="feed.rss" class="rss" title="RSS">RSS</a></li></ul><p class="mb-0">The Blog of Zachary Snow</p></div></footer></div><script type="text/javascript">document.getElementById('navbar-toggler').onclick = function(){ document.getElementById('navbarSupportedContent').classList.toggle('collapse'); };</script></body></html>

@@ -5,9 +5,25 @@
 	<title>The Blog of Zachary Snow</title>
 	<description>The Blog of Zachary Snow</description>
 	<link>https://smack0007.github.io/</link>
-	<lastBuildDate>Mon, 12 Oct 2026 00:00:00 GMT</lastBuildDate>
-	<pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+	<lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+	<pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
 	<ttl>1800</ttl>
+	<item>
+		<title><![CDATA[AI and compiling TypeScript to C]]></title>
+		<description><![CDATA[<p>I&#39;m being forced to change my employer and so I have a bit of downtime as
+the details are worked out. My next job is going to require the use of more
+AI than I currently use and so over the last couple of weeks I&#39;ve been really
+trying to build something with AI. I&#39;m taking on a project that I&#39;ve attempted
+multiple times in different forms which is attempting to compile one language
+into another.</p>
+<p>With the recent release of <a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/">TypeScript 7.1 Beta</a>
+it is now possible to use the go TypeScript Compiler API from within node.js. I wanted
+to play with these bits and though I was quite skeptical at first, the <a href="https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/">MAI Code 2</a>
+model has shown itself to be quite capable of helping me build this project.</p>]]></description>
+		<link>https://smack0007.github.io/blog/2026/ai-and-compiling-typescript-to-c.html</link>
+		<guid>https://smack0007.github.io/blog/2026/ai-and-compiling-typescript-to-c.html</guid>
+		<pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+	</item>
 	<item>
 		<title><![CDATA[Goodbye deno, you will be missed]]></title>
 		<description><![CDATA[<p>For almost as long as <a href="https://deno.com">deno</a> has been around I&#39;ve been using
@@ -266,16 +282,6 @@ bad but rather that this is the 2nd implementation and I know what I did and did
 		<link>https://smack0007.github.io/blog/2021/powered-by-typescript.html</link>
 		<guid>https://smack0007.github.io/blog/2021/powered-by-typescript.html</guid>
 		<pubDate>Fri, 04 Jun 2021 00:00:00 GMT</pubDate>
-	</item>
-	<item>
-		<title><![CDATA[Windows Terminal fork command]]></title>
-		<description><![CDATA[<p>I wanted a way to <a href="https://man7.org/linux/man-pages/man2/fork.2.html">fork</a> the current tab in <a href="https://github.com/microsoft/terminal">Windows Terminal</a> and
-so I&#39;ve come up with this PowerShell function:</p>
-<pre><code class="hljs powershell"><span class="hljs-function"><span class="hljs-keyword">function</span> <span class="hljs-title">fork</span></span> { wt <span class="hljs-literal">-w</span> <span class="hljs-number">0</span> <span class="hljs-literal">-d</span> <span class="hljs-string">&quot;<span class="hljs-variable">$</span>(Get-Location)&quot;</span> }
-</code></pre>]]></description>
-		<link>https://smack0007.github.io/blog/2021/windows-terminal-fork-command.html</link>
-		<guid>https://smack0007.github.io/blog/2021/windows-terminal-fork-command.html</guid>
-		<pubDate>Wed, 12 May 2021 00:00:00 GMT</pubDate>
 	</item>
 	</channel>
 </rss>
