@@ -37,9 +37,7 @@ me instructing it named the test almost exactly how I would have named it.
 I tend to talk to the AI as if it were my intern and one time after asking it was is blocking
 us from getting feature X implemented it responded:
 
-```
-Today, the blocker is heterogeneous variadic runtime dispatch.
-```
+> Today, the blocker is heterogeneous variadic runtime dispatch.
 
 Which is just nuts to me. I realize the domain language of the project is a domain langauge that
 would be present in a lot of training data, it still put a smirk on my face though.
